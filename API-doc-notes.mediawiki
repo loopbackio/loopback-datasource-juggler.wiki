@@ -7,3 +7,12 @@ Changes on 3/12/14:
 * Reformatted docs.json and moved the following from docs.json:
 ** hooks.js
 ** types.js
+ 
+===Missing Stuff===
+
+Many of the validation functions in validations.js don't have @params.
+
+=== Other questions ===
+
+* Why is ModelClass.registerProperty() included in ModelBuilder.js.  Should it be part of it's own class API doc?
+* Is defineReadonlyProp() a method of DataAccessObject?  It doesn't appear to be defined that way?  Is it just an internal function that shouldn't be documented? 
