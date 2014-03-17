@@ -19,3 +19,9 @@ Changes on 3/12/14:
 * Is defineReadonlyProp() a method of DataAccessObject?  It doesn't appear to be defined that way?  Is it just an internal function that shouldn't be documented? 
 * I'm a bit confused about what stuff should go into the API doc for LoopBack and what should go into LoopBack DataSource Juggler.
 
+In loopback-connector-oracle, following functions were not documented in md file; should they be?:
+* isActual
+* alterTable
+* dropTable
+* createTable
+* disconnect
