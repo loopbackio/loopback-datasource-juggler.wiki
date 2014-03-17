@@ -15,4 +15,9 @@ In [DataSource.create()](https://github.com/strongloop/loopback-datasource-juggl
 
 In [DataSource.attach](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L674) we would like to be able to make `{Function} modelClass` link to the required class.
 
+### Multiple data types allowed
+In [DataSource.prototype.automigrate()](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L721) we would like to be able to show in the Arguments table that the models argument can be either a String or an array of Strings, perhaps with something like `{String}|{String[]}`. 
 
+```
+@param {String} models Models to be migrated.  If not present, apply to all models.  This can also be an array of Strings.
+```
