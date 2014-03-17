@@ -1,6 +1,8 @@
 These are some issues I've encountered with the current StrongDocs implementation.  They are not specific to loopback-datasource-juggler.
 
-### Describing complex properties that may have multiple forms, e.g. the `properties` property below.
+### Describing complex properties 
+
+In the below example, the `properties` property may have multiple forms.
 
 ```js
  * @param {String} className Name of the model to create.
