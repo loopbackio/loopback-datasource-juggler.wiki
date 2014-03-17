@@ -1,8 +1,9 @@
-These are some issues I've encountered with the current StrongDocs implementation.  They are not specific to loopback-datasource-juggler.
+These are some issues I've encountered with the current StrongDocs implementation.  They are not specific to loopback-datasource-juggler, but many example are drawn from this repo.
 
 ### Describing complex properties 
 
-In the below example, the `properties` property may have multiple forms.
+The [DataSource.create()](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L537) 
+In the below example, the `properties` property may have multiple forms.  The description below doesn't capture all the possibilities; e.g. the acls example given in the comments.
 
 ```js
  * @param {String} className Name of the model to create.
