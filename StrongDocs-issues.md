@@ -2,8 +2,7 @@ These are some issues I've encountered with the current StrongDocs implementatio
 
 ### Describing complex properties 
 
-The [DataSource.create()](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L537) 
-In the below example, the `properties` property may have multiple forms.  The description below doesn't capture all the possibilities; e.g. the acls example given in the comments.
+In the [DataSource.create()](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L537) function, for example, the `properties` property may have multiple forms.  The description below doesn't capture all the possibilities; e.g. the acls example given in the comments.
 
 ```js
  * @param {String} className Name of the model to create.
