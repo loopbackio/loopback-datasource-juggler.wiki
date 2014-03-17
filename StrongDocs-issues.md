@@ -2,7 +2,7 @@ These are some issues I've encountered with the current StrongDocs implementatio
 
 ### Describing complex properties 
 
-In the [DataSource.create()](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L537) function, for example, the `properties` property may have multiple forms.  The description below doesn't capture all the possibilities; e.g. the acls example given in the comments.
+In [DataSource.create()](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L537), for example, the `properties` property may have multiple forms.  The description below doesn't capture all the possibilities; e.g. the acls example given in the comments.
 
 ```js
  * @param {String} className Name of the model to create.
@@ -10,3 +10,9 @@ In the [DataSource.create()](https://github.com/strongloop/loopback-datasource-j
  * @param {Object} settings Other configuration settings.
  * @returns newly created class
 ```
+
+### Referencing another object type
+
+In [DataSource.attach](https://github.com/strongloop/loopback-datasource-juggler/blob/master/lib/datasource.js#L674) we would like to be able to make `{Function} modelClass` link to the required class.
+
+
