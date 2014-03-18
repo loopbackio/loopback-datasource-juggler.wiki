@@ -10,9 +10,32 @@ Changes on 3/12/14:
 ** hooks.js
 ** types.js
 
-===Missing Stuff===
 
-* Many of the validation functions in validations.js don't have @params.
+===Validation functions===
+How to document validation functions in validations.js?  User will see functions like
+```<ModelName>.validatesNumericalityOf()```
+
+For example, signature is either
+@param {String} fieldName Name of field (property) to validate
+@options {Object} Validation configuration options
+@prop {Number} min Minimum allowed value
+@prop {Number} max Maximum allowed value
+@prop {Number} is Must have this value.
+@prop {Object} Object with a single key, 'message' whose value is the error message.
+
+OR
+
+@param {String} fieldName Name of field (property) to validate
+@options {Object} Validation configuration options
+@prop {Number} min Minimum allowed value
+@prop {Number} max Maximum allowed value
+@prop {Number} is Must have this value.
+@prop {Object} Object with a single key, 'message' whose value is an object with keys corresponding to the configuration option key names (e.g ```message: {min: 'too short', max: 'too long'}``` ) .
+
+Validatable.validatesNumericalityOf
+
+
+===Missing Stuff===
 * Comments at beginnning of loopback/lib/acl.js are not being parsed properly.  Are the things like accessType and permission properties?  There appear to be other issues re JSDoc comments in this file.
 
 ===Discovery functions===
