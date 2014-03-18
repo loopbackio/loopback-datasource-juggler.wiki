@@ -10,6 +10,7 @@ Changes on 3/12/14:
 ** hooks.js
 ** types.js
 
+== Questions ==
 ===Validation functions===
 How to document validation functions in validations.js?  User will see functions like
 ```<ModelName>.validatesNumericalityOf()```
