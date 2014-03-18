@@ -16,22 +16,23 @@ How to document validation functions in validations.js?  User will see functions
 ```<ModelName>.validatesNumericalityOf()```
 
 For example, signature is either
+<pre>
 @param {String} fieldName Name of field (property) to validate
 @options {Object} Validation configuration options
 @prop {Number} min Minimum allowed value
 @prop {Number} max Maximum allowed value
 @prop {Number} is Must have this value.
 @prop {Object} Object with a single key, 'message' whose value is the error message.
-
+</pre>
 OR
-
+<pre>
 @param {String} fieldName Name of field (property) to validate
 @options {Object} Validation configuration options
 @prop {Number} min Minimum allowed value
 @prop {Number} max Maximum allowed value
 @prop {Number} is Must have this value.
 @prop {Object} Object with a single key, 'message' whose value is an object with keys corresponding to the configuration option key names (e.g ```message: {min: 'too short', max: 'too long'}``` ) .
-
+</pre>
 Validatable.validatesNumericalityOf
 
 
