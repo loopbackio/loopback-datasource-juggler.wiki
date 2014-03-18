@@ -13,6 +13,29 @@ Changes on 3/12/14:
 * Many of the validation functions in validations.js don't have @params.
 * Comments at beginnning of loopback/lib/acl.js are not being parsed properly.  Are the things like accessType and permission properties?  There appear to be other issues re JSDoc comments in this file.
 
+===Discovery functions===
+
+Functions like discoverForeignKeys and discoverPrimaryKeys are implemented in datasource-juggler as well as in loopback-connector-oracle.  Do we need to doc both?  Or can we simply refer to the former for Oracle and MySQL?
+
+In Oracle discovery API, the tests say the functions return arrays of values. But md doc lists JSON like this:
+<pre>
+          { owner: 'STRONGLOOP',
+            tableName: 'PRODUCT',
+            columnName: 'ID',
+            dataType: 'VARCHAR2',
+            dataLength: 20,
+            nullable: 'N',
+            type: 'String' }
+          { owner: 'STRONGLOOP',
+            tableName: 'PRODUCT',
+            columnName: 'NAME',
+            dataType: 'VARCHAR2',
+            dataLength: 64,
+            nullable: 'Y',
+            type: 'String' }
+</pre>
+Is it an array or an object, or something else?
+
 === Other questions ===
 
 * Why is ModelClass.registerProperty() included in ModelBuilder.js.  Should it be part of it's own class API doc?
