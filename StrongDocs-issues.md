@@ -21,3 +21,6 @@ In [DataSource.prototype.automigrate()](https://github.com/strongloop/loopback-d
 ```
 @param {String} models Models to be migrated.  If not present, apply to all models.  This can also be an array of Strings.
 ```
+
+### Specify "any" type
+We would like to be able to specify a parameter or return value can be anything, with notation like ```{*}```.  
