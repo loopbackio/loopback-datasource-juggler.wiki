@@ -1,3 +1,4 @@
+*Things I did*
 Changes on 3/12/14:
 * Updated a bunch of .js files to fix formatting.  [https://github.com/strongloop/loopback-datasource-juggler/commit/9c2098cd352ee6b24633ac3a5a45c1792565ddd6 See commit].
 * Copied content from markdown files in LoopBack repo into JSDoc comments in this repo:
