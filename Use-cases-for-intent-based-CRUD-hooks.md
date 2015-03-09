@@ -10,7 +10,19 @@ There are different types of methods that trigger a hook function:
 1. prototype methods, such as `updateAttributes`, `save`, and `delete`. They work on a given model instance.
 2. static methods, such as `create`, `updateAll`, and `deleteAll`. They work on the a given model class.
 
-There are different purposes for hooks that I can see:
+A different taxonomy taking into account the database operation being performed:
+
+ 1. Methods that perform a full update of a single instance, i.e. they have all instance properties available and use them to replace the current data in the database. This includes both prototype methods like "save" and static methods like "create".
+
+ 2. Methods that perform a partial update of a single instance, i.e. "prototype.updateAttributes".
+
+ 3. Methods that perform a partial update of multiple instances, i.e. "updateAll".
+
+ 4. Methods that remove a single instance, i.e. "deleteById", "prototype.remove".
+ 
+ 5. Methods that perform a batch delete using a query - "deleteAll".
+
+There are different purposes for hooks that @raymondfeng can see:
 
 1. In a `before` hook, perform additional operations.
 2. In a `before` hook, run some validations and fail fast.
