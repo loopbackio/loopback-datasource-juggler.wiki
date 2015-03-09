@@ -22,4 +22,7 @@ Hooks typically need to __read__ some information from the `ctx` object and __wr
 
 Use cases from Raymond:
 
-- Calculate a license key for a subscription record before it's save to the DB. The license key is derived from a 
+- Calculate a license key for a subscription record before it's save to the DB. The license key is derived from multiple properties of the subscription, such as userId, product, and expiration date.
+- Automatically set the `created` and `modified` timestamps depending on if the intent is to create or update.
+- Hash the password for the user record.
+- Perform cascade deletion 
