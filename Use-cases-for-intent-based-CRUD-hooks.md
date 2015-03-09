@@ -42,3 +42,8 @@ Use cases from Raymond:
 Use cases from Fabien:
 
 - https://gist.github.com/fabien/9f64a306f312c8caa444
+
+Use cases from Benjamin B:
+
+- Soft deletes
+- Operations based on changed attributes (after hook using the something like the new hookState)
