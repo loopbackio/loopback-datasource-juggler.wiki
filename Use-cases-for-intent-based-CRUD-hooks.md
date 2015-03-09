@@ -26,3 +26,7 @@ Use cases from Raymond:
 - Automatically set the `created` and `modified` timestamps depending on if the intent is to create or update.
 - Hash the password for the user record.
 - Perform cascade deletion 
+
+Use cases from Fabien:
+
+- https://gist.github.com/fabien/9f64a306f312c8caa444
