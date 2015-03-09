@@ -10,13 +10,15 @@ There are different types of methods that trigger a hook function:
 1. prototype methods, such as `updateAttributes`, `save`, and `delete`. They work on a given model instance.
 2. static methods, such as `create`, `updateAll`, and `deleteAll`. They work on the a given model class.
 
-There are a few categories I can see:
+There are different purposes for hooks that I can see:
 
 1. In a `before` hook, perform additional operations.
 2. In a `before` hook, run some validations and fail fast.
 3. In a `before` hook, change/transform the input to the target DB operation.
 4. In a `after` hook, perform additional operations based on the outcome of the CRUD.
 5. In a `after` hook, change/transform the output from the target DB operation so that the callback/promise will receive a modified result.
+
+Hooks typically need to __read__ some information from the `ctx` object and __write__ some information back to hook to influence downstream operations (another hook, the target method or error handler).
 
 Use cases from Raymond:
 
