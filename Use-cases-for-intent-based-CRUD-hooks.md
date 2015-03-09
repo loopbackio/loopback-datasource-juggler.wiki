@@ -50,5 +50,4 @@ Use cases from Fabien:
 Use cases from Benjamin B:
 
 - Soft deletes
-- Operations based on changed attributes (after hook using the something like the new hookState)
- - De-normalization, 
+- Operations based on changed attributes (after hook using something like the new hookState) to de-normalization or do other operations based on the changed attributes
