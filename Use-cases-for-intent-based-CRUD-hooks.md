@@ -5,6 +5,10 @@ We recently received some feedbacks on the intent-based CRUD hooks.
 
 There are issues and ideas raised. We would like to fully understand the use cases to decide what's the best way to enhance the hook apis, especially the `ctx` structure. Community input is critical to make the exercise successful. Please contribute your use cases below.
 
+GitHub wiki does not support comments, let's keep the discussion in https://github.com/strongloop/loopback-datasource-juggler/issues/482.
+
+---
+
 There are different types of methods that trigger a hook function:
 
 1. prototype methods, such as `updateAttributes`, `save`, and `delete`. They work on a given model instance.
