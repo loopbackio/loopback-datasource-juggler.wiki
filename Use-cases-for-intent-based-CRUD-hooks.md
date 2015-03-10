@@ -73,3 +73,12 @@ Use cases from Benjamin B:
 
 - Soft deletes
 - Operations based on changed attributes (after hook using something like the new hookState) to de-normalization or do other operations based on the changed attributes
+
+Use cases from JonnyBGod (João Ribeiro)
+
+- Perform cascade deletion including S3 object deletes "after delete"
+- Generate files "after create" (on example is generate a default sitemap in S3 when application is created)
+- Change services configurations and files "after save" existing document (some cases like S3 lifecycle rules)
+- Call processing functions "after save"
+- Pre populate related collections "after create"
+- Send verification email "after create"
