@@ -71,8 +71,9 @@ Use cases from Fabien:
 
 Use cases from Benjamin B:
 
-- Soft deletes
+- Soft deletes: automatically adding isDeleted = false
 - Operations based on changed attributes (after hook using something like the new hookState) to de-normalization or do other operations based on the changed attributes
+- Limiting page size, forcing a limit
 
 Use cases from JonnyBGod (João Ribeiro)
 
