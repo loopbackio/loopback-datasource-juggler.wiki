@@ -82,3 +82,24 @@ Use cases from JonnyBGod (João Ribeiro)
 - Call processing functions "after save"
 - Pre populate related collections "after create"
 - Send verification email "after create"
+
+
+From Líus Fontenelle:
+
+- Preferred use cases (in order of most used):
+
+  - Logging/Tracking
+  - Emit events
+  - Offload async procedures via queues and/or redis, where jobs are:
+    - Delete S3 objects
+    - Processing data for reports
+    - Update statistics
+  - Send e-mails
+  - Data push
+
+- Avoided use cases (most commonly when ACID-safety is required):
+
+  - Cascade deletions
+  - Soft delete
+  - Audit log
+  - Update timestamps
